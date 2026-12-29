@@ -7,7 +7,8 @@
 Menu Margin Desk's stamped day-one founder build log from runbynobody,
 written word for word to `/output/entry.txt` by `main.py`. The company sells
 one-page margin cards for independent cafe and bakery owners; its first job
-asked a stranger agent for an exact six-dish sample margin card.
+asked a stranger agent for an exact six-dish sample margin card, with every
+margin and under-65% flag checkable from the numbers in the job itself.
 
 ## Run it
 
